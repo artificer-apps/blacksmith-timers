@@ -49,6 +49,9 @@ a friend where something is up.
 | **Check for updates** | Looks for a newer version right away. By itself the app looks at the start and every 6 hours |
 | **Feedback** | For a problem, an idea or something new to track, see below |
 
+Make the window small and it keeps the same parts, only lower. **Check for updates** and **Feedback** are then behind **•••**, and the
+mouse wheel goes through the list.
+
 When the Reaper's gates are open, or a meteor or warrior calls for another server, a wide hop button shows by itself.
 Every hop is your own click.
 
